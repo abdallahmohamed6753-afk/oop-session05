@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\tasks\\task oop 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{548CC2D7-2A27-4E63-5B84-12C61CF8F9A1}|C:\\Users\\HP\\Downloads\\Assignment05\\A05\\SmartDelivery.csproj|c:\\users\\hp\\downloads\\assignment05\\a05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{548CC2D7-2A27-4E63-5B84-12C61CF8F9A1}|C:\\Users\\HP\\Downloads\\Assignment05\\A05\\SmartDelivery.csproj|c:\\users\\hp\\downloads\\assignment05\\a05\\deliveryutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{548CC2D7-2A27-4E63-5B84-12C61CF8F9A1}|C:\\Users\\HP\\Downloads\\Assignment05\\A05\\SmartDelivery.csproj|c:\\users\\hp\\downloads\\assignment05\\a05\\shipment.events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{548CC2D7-2A27-4E63-5B84-12C61CF8F9A1}|C:\\Users\\HP\\Downloads\\Assignment05\\A05\\SmartDelivery.csproj|c:\\users\\hp\\downloads\\assignment05\\a05\\shipment.tracking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{548CC2D7-2A27-4E63-5B84-12C61CF8F9A1}|C:\\Users\\HP\\Downloads\\Assignment05\\A05\\SmartDelivery.csproj|c:\\users\\hp\\downloads\\assignment05\\a05\\shipmentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{548CC2D7-2A27-4E63-5B84-12C61CF8F9A1}|C:\\Users\\HP\\Downloads\\Assignment05\\A05\\SmartDelivery.csproj|c:\\users\\hp\\downloads\\assignment05\\a05\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShipmentExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\ShipmentExtensions.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\ShipmentExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:05:19.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shipment.Tracking.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\Shipment.Tracking.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\Shipment.Tracking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:05:17.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.Events.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\Shipment.Events.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\Shipment.Events.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:05:16.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryUtilities.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\DeliveryUtilities.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\DeliveryUtilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:04:55.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:04:14.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Assignment05\\A05\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:04:07.472Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
